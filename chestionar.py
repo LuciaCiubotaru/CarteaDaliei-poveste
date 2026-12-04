@@ -1,30 +1,3 @@
-"""
-chestionar.py — „baza de date” a poveștilor.
-Responsabil: Membrul 1 (Content & Data)
-
-Aici stau toate „ingredientele” poveștii: personaje, locuri, obiective,
-probleme și finaluri, grupate pe tipuri de poveste.
-Fișierul NU are logică (fără if, for, input) — doar liste cu texte.
-
-⚠️ Nu schimba numele cheilor ("personaje", "locuri", ...) fără să anunți
-   echipa: generatorul (Membrul 2) le folosește exact așa.
-
-REGULI DE SCRIERE (ca textele să sune bine în propoziție):
-  personaje -> cu articol:            "un pirat curajos"
-  locuri    -> cu prepoziție:         "pe o insulă misterioasă"
-  obiective -> încep cu „să” + verb:  "să găsească o comoară"
-  probleme  -> cu articol:            "o furtună uriașă"
-  finaluri  -> verb la trecut:        "a devenit legendă"
-
-TESTUL PROPOZIȚIEI — citește cu voce tare:
-  "A fost odată [personaj] care trăia [loc] și voia [obiectiv].
-   Dar a apărut [problemă]. În final, eroul [final]."
-
-CE AI DE FĂCUT: caută „TODO” și completează. Fiecare listă trebuie să aibă
-cel puțin 4 elemente (finalurile cel puțin 3).
-Rulează  python chestionar.py  ca să vezi ce mai lipsește.
-"""
-
 TIPURI_POVESTE = {
     # ------------------------------------------------------------------
     # AVENTURĂ — exemplu aproape complet. Uită-te aici cum se scrie!
@@ -34,7 +7,8 @@ TIPURI_POVESTE = {
             "un pirat curajos",
             "o exploratoare tânără",
             "un cavaler stângaci",
-            # TODO: adaugă încă un personaj de aventură
+            "print ingamfat",
+            
         ],
         "locuri": [
             "pe o insulă misterioasă",
@@ -46,7 +20,7 @@ TIPURI_POVESTE = {
             "să găsească o comoară pierdută",
             "să salveze satul de un blestem",
             "să ajungă primul pe vârful muntelui",
-            # TODO: adaugă încă un obiectiv
+            "sa devina regele al regatului",
         ],
         "probleme": [
             "o furtună uriașă",
@@ -57,7 +31,7 @@ TIPURI_POVESTE = {
         "finaluri": [
             "s-a întors acasă ca un adevărat erou",
             "a găsit comoara, dar a împărțit-o cu tot satul",
-            # TODO: adaugă un final surprinzător
+            "acesta nu a reusit si a fost inchis in temnita",
         ],
     },
 
@@ -68,24 +42,32 @@ TIPURI_POVESTE = {
         "personaje": [
             "un astronaut curios",
             "o hackeriță genială",
-            # TODO: încă 2 personaje SF (ex: un robot, un extraterestru...)
+            "Macroflump-9",
+            "Bleebop",
         ],
         "locuri": [
             "pe o stație spațială",
-            # TODO: încă 3 locuri SF (planete, nave, orașe din viitor...)
+            "planeta Blaap",
+            "Statia Mega",
+            "Marte",
         ],
         "obiective": [
             "să repare mașina timpului",
-            # TODO: încă 3 obiective SF
+            "sa salveze planeta Blaap",
+            "sa repare statia Mega",
+            "sa viziteze planeta Marte",
         ],
         "probleme": [
             "o ploaie de meteoriți",
             "un virus informatic",
-            # TODO: încă 2 probleme SF
+            "inamici extrateresti",
+            "sabotatori din statia Mega",
         ],
         "finaluri": [
             "a salvat galaxia",
-            # TODO: încă 2 finaluri SF
+            "au pierdut impotriva inamicilor",
+            "au salvat planeta Blaap"
+
         ],
     },
 
@@ -95,19 +77,34 @@ TIPURI_POVESTE = {
     "comedie": {
         "personaje": [
             "un pisoi leneș",
-            # TODO: încă 3 personaje amuzante
+            "un soarece nazdravan",
+            "un caine cu multa energie",
+            "un hamster inteligent"
         ],
         "locuri": [
-            # TODO: 4 locuri (ex: "într-o cantină școlară")
+            "casa stapanului",
+            "curtea casei",
+            "strada rasului",
+            "orasul Laughoville",
+            
         ],
         "obiective": [
-            # TODO: 4 obiective amuzante (ex: "să mănânce cel mai mare tort din lume")
+            "sa doarma la nesfarsit",
+            "sa ajunga pe luna",
+            "sa se joace cu cel mai bun os din lume",
+            "sa devina un inventator",
+
         ],
         "probleme": [
-            # TODO: 4 probleme amuzante (ex: "o invazie de găini")
+            "un gangul de motani rai",
+            "oameni din oras care ii pot prinde",
+            "papaglul malefic care vrea sa le faca rau",
+            "invazie de gaini care au fost lasati accidental",
         ],
         "finaluri": [
-            # TODO: 3 finaluri amuzante
+            "cei patru ajung pe luna si locuiesc acolo",
+            "Oameni iau pus intrun centru de adoptie",
+            "Papagalul ia oprit pe cei patru si a cucerit lumea"
         ],
     },
 
