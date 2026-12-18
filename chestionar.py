@@ -34,6 +34,7 @@ TIPURI_POVESTE = {
             "un pirat curajos",
             "o exploratoare tânără",
             "un cavaler stângaci",
+            "o maimuta vorbitoare",
             # TODO: adaugă încă un personaj de aventură
         ],
         "locuri": [
@@ -46,6 +47,7 @@ TIPURI_POVESTE = {
             "să găsească o comoară pierdută",
             "să salveze satul de un blestem",
             "să ajungă primul pe vârful muntelui",
+            "pe plaja secreta din hawaii",
             # TODO: adaugă încă un obiectiv
         ],
         "probleme": [
@@ -53,10 +55,12 @@ TIPURI_POVESTE = {
             "un pod prăbușit",
             "un dragon furios",
             "o capcană ascunsă",
+            "o sirena malefica",
         ],
         "finaluri": [
             "s-a întors acasă ca un adevărat erou",
             "a găsit comoara, dar a împărțit-o cu tot satul",
+            "i-a mancat cainele rasplata primita cand a invins raul",
             # TODO: adaugă un final surprinzător
         ],
     },
@@ -68,23 +72,35 @@ TIPURI_POVESTE = {
         "personaje": [
             "un astronaut curios",
             "o hackeriță genială",
+            "o pisica vorbitoare",
+            "un vanzator suspicios",
             # TODO: încă 2 personaje SF (ex: un robot, un extraterestru...)
         ],
         "locuri": [
             "pe o stație spațială",
+            "in cascada secretelor",
+            "in padurea zanelor",
+            "intr-un calculator gigantic",
             # TODO: încă 3 locuri SF (planete, nave, orașe din viitor...)
         ],
         "obiective": [
             "să repare mașina timpului",
+            "sa invinga raufacatorul",
+            "sa faca rost de cheia usii magice",
+            "sa gaseasca cela 3 pietre pretiose ale taramului",
             # TODO: încă 3 obiective SF
         ],
         "probleme": [
             "o ploaie de meteoriți",
             "un virus informatic",
+            "o ploaie de pirania",
+            "un soim care vrea sa ii ia harta",
             # TODO: încă 2 probleme SF
         ],
         "finaluri": [
             "a salvat galaxia",
+            "a fost aplaudat de toti satenii",
+            "a primit o statuie cu fata lui",
             # TODO: încă 2 finaluri SF
         ],
     },
@@ -95,18 +111,36 @@ TIPURI_POVESTE = {
     "comedie": {
         "personaje": [
             "un pisoi leneș",
+            "un caine care ochii mult prea mari",
+            "o pasare care are o palarie vorbitoare",
+            "o buburuza care spune glume din 5 in 5 minute",
             # TODO: încă 3 personaje amuzante
         ],
         "locuri": [
+            "in beciul scolii",
+            "in podul castelului abandonat",
+            "in camera secreta a raufacatorului",
+            "in camara mamei sale",
             # TODO: 4 locuri (ex: "într-o cantină școlară")
         ],
         "obiective": [
+            "sa castige un million de lei",
+            "sa gaseasca un spiridus care se joaca uno",
+            "sa prinda dinozaurul cel mic",
+            "sa gateasca cea mai buna pizza",
             # TODO: 4 obiective amuzante (ex: "să mănânce cel mai mare tort din lume")
         ],
         "probleme": [
+            "un taur ii ia sabia",
+            "cainele ii ia mancarea",
+            "si-a sclintit spranceana",
+            "ii este foame",            
             # TODO: 4 probleme amuzante (ex: "o invazie de găini")
         ],
         "finaluri": [
+            "cade cu tortul pe jos",
+            "a primit un e-mail rautacios de la raufacator",
+            "spune o gluma buna si toata lumea rade",
             # TODO: 3 finaluri amuzante
         ],
     },
