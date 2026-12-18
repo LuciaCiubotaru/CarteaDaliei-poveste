@@ -39,9 +39,9 @@ def alege_elemente(tip):
     elemente = {
         "personaj": alege(date["personaje"]),
         "loc": alege(date["locuri"]),
-        # TODO: adaugă "obiectiv"  (din lista "obiective")
-        # TODO: adaugă "problema"  (din lista "probleme")
-        # TODO: adaugă "final"     (din lista "finaluri")
+        "obiectiv":alege(date["obiective"]),
+        "problema":alege(date["probleme"]),
+        "final":alege(date["finaluri"]),
     }
     return elemente
 
@@ -52,8 +52,14 @@ def genereaza_poveste(tip, nume_erou):
     - tip: un tip din chestionar.py, ex. "aventura"
     - nume_erou: numele scris de utilizator
     """
+    if tip not in TIPURI_POVESTE:
+        raise ValueError(f"Tip necunoscut: {tip}")
+
     # TODO: dacă tipul nu există în TIPURI_POVESTE, aruncă o eroare clară:
     #       raise ValueError(f"Tip necunoscut: {tip}")
+
+    if not nume_erou:
+        nume_erou=random.choice(["Ana", "Matei", "Ioana", "Luca"])
 
     # TODO: dacă nume_erou e gol, alege un nume la întâmplare
     #       dintr-o listă, ex. ["Ana", "Matei", "Ioana", "Luca"]
@@ -62,11 +68,14 @@ def genereaza_poveste(tip, nume_erou):
 
     text = (
         f"A fost odată {e['personaj']} pe nume {nume_erou}, care trăia {e['loc']}. "
+        f"{nume_erou} voia {e['obiectiv']}, dar {e['problema']} il impiedica."
+        f"In cele din urma, {e['final']}."
         # TODO: continuă povestea folosind e['obiectiv'], e['problema'] și e['final']
         #       Exemplu: f"{nume_erou} voia {e['obiectiv']}. "
     )
 
     titlu = f"Povestea lui {nume_erou}"
+    nume_erou=random.choice(["Marian", "Rex", "Lucas", "Octavian"])
     # BONUS: fă o listă cu 3 titluri diferite și alege unul la întâmplare
 
     return titlu, text
@@ -74,8 +83,9 @@ def genereaza_poveste(tip, nume_erou):
 
 def numara_cuvinte(text):
     """Întoarce câte cuvinte are textul. Indiciu: text.split()"""
+    return len(text.split())
     # TODO: completează funcția
-    return 0
+    #return 0
 
 
 # ======================================================================
@@ -119,7 +129,7 @@ if __name__ == "__main__":
         probleme_gasite.append("numara_cuvinte nu numără corect")
 
     if probleme_gasite:
-        print("Mai ai de lucru:")
+        print("Mai ai de lucru pt seara:")
         for p in probleme_gasite:
             print("   ⏳", p)
         print("\nCaută „TODO” în fișier.")

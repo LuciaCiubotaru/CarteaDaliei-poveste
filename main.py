@@ -50,8 +50,11 @@ def cere_nume():
             dar nu poate avea mai mult de 20 de caractere.
     """
     nume = input("Cum se numește eroul? (Enter = la întâmplare) ").strip()
-    # TODO: cât timp numele are mai mult de 20 de caractere,
-    #       afișează un mesaj și cere-l din nou (folosește while, ca în alege_tip)
+    nume = input("Cum se numește eroul? (Enter = la întâmplare) ").strip()
+    while len(nume) > 20:
+        print("Numele este prea lung (maxim 20 de caractere).")
+        nume = input("Te rog introdu un nume mai scurt (sau Enter = la întâmplare): ").strip()
+    return nume
     return nume
 
 
@@ -79,7 +82,8 @@ def salveaza_poveste(titlu, text, fisier=FISIER_POVESTI):
             f.write(...)
     Scrie titlul, apoi textul, apoi un rând gol între povești.
     """
-    # TODO: completează salvarea
+    with open(fisier, "a", encoding="utf-8") as f:
+        f.write(f"{titlu}\n{text}\n\n")
     print("(salvarea nu e gata încă)")
 
 
@@ -89,7 +93,18 @@ def citeste_povesti(fisier=FISIER_POVESTI):
     Dacă fișierul nu există încă, afișează „Încă nu ai salvat nicio poveste.”
     Indiciu: verifică cu os.path.exists(fisier) sau folosește try/except FileNotFoundError.
     """
-    # TODO: completează citirea
+    if not os.path.exists(fisier):
+        print("Încă nu ai salvat nicio poveste.")
+        return
+
+    with open(fisier, "r", encoding="utf-8") as f:
+        continut = f.read()
+
+    if not continut.strip():
+        print("Încă nu ai salvat nicio poveste.")
+    else:
+        print("\n" + "=" * 50)
+        print(continut)
     print("(citirea nu e gata încă)")
 
 
@@ -110,8 +125,9 @@ def meniu():
             nume = cere_nume()
             titlu, text = genereaza_poveste(tip, nume)
             afiseaza(titlu, text)
-            # TODO: întreabă utilizatorul „Salvezi povestea? (da/nu)”
-            #       și, dacă răspunde „da”, apelează salveaza_poveste(titlu, text)
+            raspuns = input("Salvezi povestea? (da/nu) ").strip().lower()
+            if raspuns == "da":
+                salveaza_poveste(titlu, text)
         elif optiune == "2":
             citeste_povesti()
         elif optiune == "3":
