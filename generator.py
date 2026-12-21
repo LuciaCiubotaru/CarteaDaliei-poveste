@@ -39,9 +39,15 @@ def alege_elemente(tip):
     elemente = {
         "personaj": alege(date["personaje"]),
         "loc": alege(date["locuri"]),
+<<<<<<< HEAD
+        "obiectiv": alege(date["obiective"]),
+        "problema": alege(date["probleme"]),
+        "final": alege(date["finaluri"]),
+=======
         "obiectiv":alege(date["obiective"]),
         "problema":alege(date["probleme"]),
         "final":alege(date["finaluri"]),
+>>>>>>> main
     }
     return elemente
 
@@ -55,6 +61,10 @@ def genereaza_poveste(tip, nume_erou):
     if tip not in TIPURI_POVESTE:
         raise ValueError(f"Tip necunoscut: {tip}")
 
+<<<<<<< HEAD
+    if not nume_erou or not nume_erou.strip():
+        nume_erou = random.choice(["Ana", "Matei", "Ioana", "Luca"])
+=======
     # TODO: dacă tipul nu există în TIPURI_POVESTE, aruncă o eroare clară:
     #       raise ValueError(f"Tip necunoscut: {tip}")
 
@@ -64,10 +74,24 @@ def genereaza_poveste(tip, nume_erou):
     # TODO: dacă nume_erou e gol, alege un nume la întâmplare
     #       dintr-o listă, ex. ["Ana", "Matei", "Ioana", "Luca"]
 
+>>>>>>> main
     e = alege_elemente(tip)
 
     text = (
         f"A fost odată {e['personaj']} pe nume {nume_erou}, care trăia {e['loc']}. "
+<<<<<<< HEAD
+        f"A fost odată {e['personaj']} pe nume {nume_erou}, care trăia {e['loc']}. "
+        f"{nume_erou} voia {e['obiectiv']}, dar a apărut o problemă: {e['problema']}. "
+        f"În cele din urmă, totul s-a încheiat așa: {e['final']}."
+    )
+
+    titluri_posibile = [
+        f"Povestea lui {nume_erou}",
+        f"Marea aventură a lui {nume_erou}",
+        f"Secretul din {e['loc']} — {nume_erou}",
+    ]
+    titlu = random.choice(titluri_posibile)
+=======
         f"{nume_erou} voia {e['obiectiv']}, dar {e['problema']} il impiedica."
         f"In cele din urma, {e['final']}."
         # TODO: continuă povestea folosind e['obiectiv'], e['problema'] și e['final']
@@ -77,6 +101,7 @@ def genereaza_poveste(tip, nume_erou):
     titlu = f"Povestea lui {nume_erou}"
     nume_erou=random.choice(["Marian", "Rex", "Lucas", "Octavian"])
     # BONUS: fă o listă cu 3 titluri diferite și alege unul la întâmplare
+>>>>>>> main
 
     return titlu, text
 
@@ -84,8 +109,11 @@ def genereaza_poveste(tip, nume_erou):
 def numara_cuvinte(text):
     """Întoarce câte cuvinte are textul. Indiciu: text.split()"""
     return len(text.split())
+<<<<<<< HEAD
+=======
     # TODO: completează funcția
     #return 0
+>>>>>>> main
 
 
 # ======================================================================
@@ -129,9 +157,17 @@ if __name__ == "__main__":
         probleme_gasite.append("numara_cuvinte nu numără corect")
 
     if probleme_gasite:
+<<<<<<< HEAD
+        print("Mai ai de lucru:")
+=======
         print("Mai ai de lucru pt seara:")
+>>>>>>> main
         for p in probleme_gasite:
             print("   ⏳", p)
         print("\nCaută „TODO” în fișier.")
     else:
+<<<<<<< HEAD
         print("🎉 Totul funcționează! Poți face pull request.")
+=======
+        print("🎉 Totul funcționează! Poți face pull request.")
+>>>>>>> main
