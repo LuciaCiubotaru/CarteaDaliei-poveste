@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 """
 chestionar.py — „baza de date” a poveștilor.
 Responsabil: Membrul 1 (Content & Data)
@@ -28,13 +29,23 @@ Rulează  python chestionar.py  ca să vezi ce mai lipsește.
 TIPURI_POVESTE = {
     # ------------------------------------------------------------------
     # AVENTURĂ
+=======
+TIPURI_POVESTE = {
+    # ------------------------------------------------------------------
+    # AVENTURĂ — exemplu aproape complet. Uită-te aici cum se scrie!
+>>>>>>> main
     # ------------------------------------------------------------------
     "aventura": {
         "personaje": [
             "un pirat curajos",
             "o exploratoare tânără",
             "un cavaler stângaci",
+<<<<<<< HEAD
             "un băiat pe nume Crăciun"
+=======
+            "print ingamfat",
+            
+>>>>>>> main
         ],
         "locuri": [
             "pe o insulă misterioasă",
@@ -46,29 +57,45 @@ TIPURI_POVESTE = {
             "să găsească o comoară pierdută",
             "să salveze satul de un blestem",
             "să ajungă primul pe vârful muntelui",
+<<<<<<< HEAD
             "să devină precum bunicul său"
+=======
+            "sa devina regele al regatului",
+>>>>>>> main
         ],
         "probleme": [
             "o furtună uriașă",
             "un pod prăbușit",
             "un dragon furios",
             "o capcană ascunsă",
+<<<<<<< HEAD
             "dar nu avea forța sau carimsa bunicului său"
+=======
+>>>>>>> main
         ],
         "finaluri": [
             "s-a întors acasă ca un adevărat erou",
             "a găsit comoara, dar a împărțit-o cu tot satul",
+<<<<<<< HEAD
             "a devenit un adevărat Crăciun, nu numai el, ci și ziua de 25 decembrie"
+=======
+            "acesta nu a reusit si a fost inchis in temnita",
+>>>>>>> main
         ],
     },
 
     # ------------------------------------------------------------------
+<<<<<<< HEAD
     # SF
+=======
+    # SF — început, mai trebuie completat
+>>>>>>> main
     # ------------------------------------------------------------------
     "sf": {
         "personaje": [
             "un astronaut curios",
             "o hackeriță genială",
+<<<<<<< HEAD
             "un om care s-a plictisit",
             "un Vortegaunt pierdut"
         ],
@@ -83,10 +110,27 @@ TIPURI_POVESTE = {
             "să detroneze liderul și să înceteze formarea unui portal spre lumea extratereștilor",
             "să preia cristalul de la omanii în control",
             "să ajungă acasă"
+=======
+            "Macroflump-9",
+            "Bleebop",
+        ],
+        "locuri": [
+            "pe o stație spațială",
+            "planeta Blaap",
+            "Statia Mega",
+            "Marte",
+        ],
+        "obiective": [
+            "să repare mașina timpului",
+            "sa salveze planeta Blaap",
+            "sa repare statia Mega",
+            "sa viziteze planeta Marte",
+>>>>>>> main
         ],
         "probleme": [
             "o ploaie de meteoriți",
             "un virus informatic",
+<<<<<<< HEAD
             "oamenii rezistă",
             "cristalul se sparge",
             "nava îi explodează"
@@ -96,15 +140,30 @@ TIPURI_POVESTE = {
             "cristalul este readus acasă",
             "astronautul moare, trupul lui fiind adus acaasă",
             "liderul omorât, iar portalul nu a fost lăsat a se forma"
+=======
+            "inamici extrateresti",
+            "sabotatori din statia Mega",
+        ],
+        "finaluri": [
+            "a salvat galaxia",
+            "au pierdut impotriva inamicilor",
+            "au salvat planeta Blaap"
+
+>>>>>>> main
         ],
     },
 
     # ------------------------------------------------------------------
+<<<<<<< HEAD
     # COMEDIE
+=======
+    # COMEDIE — aproape gol, e rândul tău! 😄
+>>>>>>> main
     # ------------------------------------------------------------------
     "comedie": {
         "personaje": [
             "un pisoi leneș",
+<<<<<<< HEAD
             "o oaie de pluș",
             "un clovn",
             "gemeni poznași"
@@ -132,10 +191,41 @@ TIPURI_POVESTE = {
             "fratele este fericit de noua sa jucărie",
             "baloanelese agață de el și îl duc la cer",
             "primesc o observație și nota scăzută la purtare"
+=======
+            "un soarece nazdravan",
+            "un caine cu multa energie",
+            "un hamster inteligent"
+        ],
+        "locuri": [
+            "casa stapanului",
+            "curtea casei",
+            "strada rasului",
+            "orasul Laughoville",
+            
+        ],
+        "obiective": [
+            "sa doarma la nesfarsit",
+            "sa ajunga pe luna",
+            "sa se joace cu cel mai bun os din lume",
+            "sa devina un inventator",
+
+        ],
+        "probleme": [
+            "un gangul de motani rai",
+            "oameni din oras care ii pot prinde",
+            "papaglul malefic care vrea sa le faca rau",
+            "invazie de gaini care au fost lasati accidental",
+        ],
+        "finaluri": [
+            "cei patru ajung pe luna si locuiesc acolo",
+            "Oameni iau pus intrun centru de adoptie",
+            "Papagalul ia oprit pe cei patru si a cucerit lumea"
+>>>>>>> main
         ],
     },
 
     # ------------------------------------------------------------------
+<<<<<<< HEAD
     # MISTER
     # ------------------------------------------------------------------
 
@@ -171,6 +261,14 @@ TIPURI_POVESTE = {
         ],
     },
 }
+=======
+    # BONUS: inventează un tip nou de poveste (basm, mister, horror ușor...)
+    # Copiază structura de mai sus și completează toate cele 5 liste.
+    # ------------------------------------------------------------------
+}
+
+
+>>>>>>> main
 # ======================================================================
 # Verificare automată — NU trebuie modificată.
 # Rulează:  python chestionar.py
@@ -199,4 +297,8 @@ if __name__ == "__main__":
     if totul_ok:
         print("🎉 Totul e complet! Poți face pull request.")
     else:
+<<<<<<< HEAD
         print("Mai ai de completat. Caută „TODO” în fișier.")
+=======
+        print("Mai ai de completat. Caută „TODO” în fișier.")
+>>>>>>> main

@@ -50,8 +50,16 @@ def cere_nume():
             dar nu poate avea mai mult de 20 de caractere.
     """
     nume = input("Cum se numește eroul? (Enter = la întâmplare) ").strip()
+<<<<<<< HEAD
     while len(nume) > 20:
         nume = input("Numele este prea lung (maxim 20 de caractere). Încearcă din nou: ").strip()
+=======
+    nume = input("Cum se numește eroul? (Enter = la întâmplare) ").strip()
+    while len(nume) > 20:
+        print("Numele este prea lung (maxim 20 de caractere).")
+        nume = input("Te rog introdu un nume mai scurt (sau Enter = la întâmplare): ").strip()
+    return nume
+>>>>>>> main
     return nume
 
 
@@ -94,6 +102,7 @@ def citeste_povesti(fisier=FISIER_POVESTI):
         print("Încă nu ai salvat nicio poveste.")
         return
 
+<<<<<<< HEAD
     with open(fisier, encoding="utf-8") as f:
         continut = f.read().strip()
 
@@ -105,6 +114,17 @@ def citeste_povesti(fisier=FISIER_POVESTI):
     print("POVEȘTI SALVATE")
     print("=" * 50)
     print(continut)
+=======
+    with open(fisier, "r", encoding="utf-8") as f:
+        continut = f.read()
+
+    if not continut.strip():
+        print("Încă nu ai salvat nicio poveste.")
+    else:
+        print("\n" + "=" * 50)
+        print(continut)
+    print("(citirea nu e gata încă)")
+>>>>>>> main
 
 
 # ---------------------------------------------------------------------
@@ -124,7 +144,11 @@ def meniu():
             nume = cere_nume()
             titlu, text = genereaza_poveste(tip, nume)
             afiseaza(titlu, text)
+<<<<<<< HEAD
             raspuns = input("\nSalvezi povestea? (da/nu) ").strip().lower()
+=======
+            raspuns = input("Salvezi povestea? (da/nu) ").strip().lower()
+>>>>>>> main
             if raspuns == "da":
                 salveaza_poveste(titlu, text)
         elif optiune == "2":
@@ -180,4 +204,8 @@ if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "test":
         verificare()
     else:
+<<<<<<< HEAD
         meniu()
+=======
+        meniu()
+>>>>>>> main
