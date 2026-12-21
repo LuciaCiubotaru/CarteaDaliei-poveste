@@ -23,7 +23,7 @@ TIPURI_POVESTE = {
             "sa devina regele al regatului",
         ],
         "probleme": [
-            "o furtună uriașă",
+            "o furtună mareata",
             "un pod prăbușit",
             "un dragon furios",
             "o capcană ascunsă",

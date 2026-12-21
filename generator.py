@@ -75,7 +75,7 @@ def genereaza_poveste(tip, nume_erou):
     )
 
     titlu = f"Povestea lui {nume_erou}"
-    nume_erou=random.choice(["Marian", "Rex", "Lucas", "Octavian"])
+    nume_erou=random.choice(["Marian", "Rexus", "Lucas", "Octavian"])
     # BONUS: fă o listă cu 3 titluri diferite și alege unul la întâmplare
 
     return titlu, text

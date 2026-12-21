@@ -1,2 +1,1 @@
-def aduna(a, b):
-    print(a + b)
+print("Hello world")

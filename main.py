@@ -113,7 +113,7 @@ def citeste_povesti(fisier=FISIER_POVESTI):
 # ---------------------------------------------------------------------
 
 def meniu():
-    print("✨ Bine ai venit la GENERATORUL DE POVEȘTI! ✨")
+    print("✨ Bine ai venit la GENERATORUL DE POEME! ✨")
     while True:
         print("\n1. Poveste nouă")
         print("2. Vezi poveștile salvate")
